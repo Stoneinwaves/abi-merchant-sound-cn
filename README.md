@@ -2,12 +2,12 @@
 
 **MerchantSound CN — Field Merchant Audio Overlay for Arena Breakout: Infinite**
 
-## Windows 一键下载 · 解压即用
+## Windows 一键下载 · 双击即用
 
-**[⬇ 下载 v2.2.1 Windows 完整版 ZIP（约 63 MB）](https://github.com/Stoneinwaves/abi-merchant-sound-cn/releases/download/v2.2.1/MerchantSound-v2.2.1-Windows-Full.zip)**
+**[⬇ 下载 v2.2.1 Windows 单文件 EXE](https://github.com/Stoneinwaves/abi-merchant-sound-cn/releases/download/v2.2.1/MerchantSound-v2.2.1-Windows.exe)**
 
-1. 下载并解压整个 ZIP，保留 EXE 旁边的 `_internal` 文件夹。便携版自带运行依赖和参考音效，无需安装 Python 或另下音效库。
-2. 双击 `MerchantSound-v2.2.1.exe`。程序启动后自动监听，悬浮窗在屏幕上方显示。
+1. 下载并双击 `MerchantSound-v2.2.1-Windows.exe`。运行依赖和参考音效已内置，无需解压、安装 Python 或另下音效库。
+2. 等待悬浮窗出现在屏幕上方。程序启动后自动监听，单文件版需要几秒加载内置文件。
 3. **暂停或恢复**：右键任务栏通知区域的「行商听声」托盘图标，点 **开始或停止监听**。同一菜单项可以来回切换。图标没显示时，点任务栏右下角的 **^** 展开。
 4. **彻底关闭**：右键同一个托盘图标，点 **退出**。悬浮窗鼠标穿透，操作都在托盘菜单里。
 
