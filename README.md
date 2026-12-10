@@ -15,6 +15,8 @@ Match pickup and drop sounds locally, then see gold and red candidates by grid s
 
 ## Windows 快速开始
 
+便携版见 [v2.2.1 发布页](https://github.com/Stoneinwaves/abi-merchant-sound-cn/releases/tag/v2.2.1)。下载完整版 ZIP，解压整个目录，再双击 `MerchantSound-v2.2.1.exe`。
+
 安装 64 位 Python 3.12（含 Tk），在仓库目录打开 PowerShell。
 
 ```powershell
@@ -45,7 +47,7 @@ py -3.12 -m venv .venv
 | [neverh8me/abi-merchant-helper @ e79f5b6](https://github.com/neverh8me/abi-merchant-helper/tree/e79f5b6d66b476cec963c7d10187ca3266acc274) | WAV 样本、动作分组和行商候选数据。上游应用使用 GPL-3.0，其游戏素材不在该许可范围内 |
 | [hexaov91/abi-assets @ 13c11fc](https://github.com/hexaov91/abi-assets/blob/13c11fca1d01a6aba377ffb9f798ed3190f18059/localization/game/zh-TW.json) | 游戏繁中词表，按物品 ID 对照后转为简体 |
 
-此仓库提供独立的 Python 实现和本地导入工具。游戏音效、物品数据和词表归对应权利人所有，未随仓库分发。本项目为玩家自制，与游戏官方无关联。
+此仓库的源码树提供独立的 Python 实现和本地导入工具。便携版作为 Release 附件提供，包含参考音效和词表。游戏音效、物品数据和词表归对应权利人所有。本项目为玩家自制，与游戏官方无关联。
 
 ## 权利反馈 / Rights inquiries
 
