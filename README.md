@@ -47,6 +47,12 @@ py -3.12 -m venv .venv
 
 此仓库提供独立的 Python 实现和本地导入工具。游戏音效、物品数据和词表归对应权利人所有，未随仓库分发。本项目为玩家自制，与游戏官方无关联。
 
+## 权利反馈 / Rights inquiries
+
+本项目由玩家制作，供交流和分享。如果权利人对本仓库的内容有异议，可通过 GitHub Issues 提供相关文件或页面链接，并简述涉及的权利。维护者会核实并处理，必要时更正或移除相关内容。请勿在公开 Issue 中提交身份证件等个人信息。
+
+This is an unofficial fan project shared with the community. Rights holders can raise a concern through GitHub Issues by identifying the relevant file or page and briefly describing the issue. The maintainer will review the report and correct or remove the material as appropriate. Please keep personal documents out of public issues.
+
 ## English quick start
 
 Run the Windows setup commands above, then use the system tray to import one of the generated demo WAV files. For game matching, supply your own local reference library via `prepare_library.py import`. The interface is in Simplified Chinese. Item labels use ID-matched localization and can be corrected locally. Exact mainland server wording and current loot pools still need in-game verification.
