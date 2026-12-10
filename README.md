@@ -1,6 +1,21 @@
-# 行商听声｜暗区突围：无限国服适配
+# 行商听声悬浮窗｜暗区突围：无限国服适配
 
-**MerchantSound CN — Field Merchant Audio Matcher for Arena Breakout: Infinite**
+**MerchantSound CN — Field Merchant Audio Overlay for Arena Breakout: Infinite**
+
+## Windows 一键下载 · 解压即用
+
+**[⬇ 下载 v2.2.1 Windows 完整版 ZIP（约 63 MB）](https://github.com/Stoneinwaves/abi-merchant-sound-cn/releases/download/v2.2.1/MerchantSound-v2.2.1-Windows-Full.zip)**
+
+1. 下载并解压整个 ZIP，保留 EXE 旁边的 `_internal` 文件夹。便携版自带运行依赖和参考音效，无需安装 Python 或另下音效库。
+2. 双击 `MerchantSound-v2.2.1.exe`。程序启动后自动监听，悬浮窗在屏幕上方显示。
+3. **暂停或恢复**：右键任务栏通知区域的「行商听声」托盘图标，点 **开始或停止监听**。同一菜单项可以来回切换。图标没显示时，点任务栏右下角的 **^** 展开。
+4. **彻底关闭**：右键同一个托盘图标，点 **退出**。悬浮窗鼠标穿透，操作都在托盘菜单里。
+
+## 技术与使用风险
+
+- **音频**：使用 PyAudioWPatch 调用 Windows WASAPI 回环，采集默认播放设备的输出。游戏、音乐和语音等共用该设备的声音都可能被采集，识别在本机完成。NumPy、SciPy 和 SoundFile 用于音频处理、匹配和读取。
+- **悬浮窗**：使用 Tk 和 Windows 窗口 API 实现透明、置顶和鼠标穿透，使用 pystray 和 Pillow 提供托盘图标。程序不截屏、不读写游戏内存、不注入游戏进程，也不模拟游戏按键。
+- **素材与风险**：完整版带有游戏参考音效和中文参考名，具体来源见下方引用。本项目为非官方玩家工具，无法保证符合当前游戏规则或反作弊要求，也无法保证账号安全。请先了解游戏规则，自行决定是否使用并承担使用风险。匹配结果仅供参考。
 
 听拿起声，也听放下声。把可能的金与大金按格数列在 Windows 浮窗里，1×1 放在最左侧，每种尺寸独占一列。
 
@@ -13,9 +28,7 @@ Match pickup and drop sounds locally, then see gold and red candidates by grid s
 - **打开即监听，透明浮窗置顶并穿透鼠标。** 支持通过托盘暂停、退出和导入录音。WASAPI 采集 Windows 默认播放设备输出，音乐、语音等其他声音也会进入监听。识别在本机运行，使用音频，不截屏、不读游戏内存。
 - **参考库有版本范围。** 上游的候选分组来自国际服公开资料，国服更新后的物品池和实战识别率有待核对。欢迎通过 Issues 提交物品 ID、国服显示名和游戏版本。
 
-## Windows 快速开始
-
-便携版见 [v2.2.1 发布页](https://github.com/Stoneinwaves/abi-merchant-sound-cn/releases/tag/v2.2.1)。下载完整版 ZIP，解压整个目录，再双击 `MerchantSound-v2.2.1.exe`。
+## 从源码运行
 
 安装 64 位 Python 3.12（含 Tk），在仓库目录打开 PowerShell。
 
