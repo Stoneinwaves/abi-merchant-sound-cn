@@ -1,0 +1,6 @@
+numpy==2.2.6
+scipy==1.15.3
+PyAudioWPatch==0.2.12.9
+soundfile==0.14.0
+Pillow==12.3.0
+pystray==0.19.5
